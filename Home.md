@@ -1,3 +1,4 @@
+[raw]
 Welcome to the 8086-Emulator wiki!
 
 [Help]
@@ -37,3 +38,4 @@ Notes:
  -Registers prefixed with an asterisk.
 -The commandline can be used to specify a script that is executed at start up.
 -All script files must have the following text as their fist line (no preceding blank lines allowed): "[SCRIPT]".
+[/raw]
