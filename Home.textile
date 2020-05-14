@@ -1,14 +1,12 @@
-[raw]
-Welcome to the 8086-Emulator wiki!
-
 [Help]
 ?                             Displays this summary.
 $ Path                        Executes the commands in the specified file.
 [Segment:Offset]              Displays the specified memory location contents as a byte, word, and first two bytes as characters.
-[Segment:Offset] = Value      Writes the specified byte/word to the specified memory address.
-[Segment:Offset] = {values}   Writes the specified values to the specified memory address.
+[Segment:Offset] = Value      Writes the specified byte/word/character to the specified memory address.
+[Segment:Offset] = {values}   Writes the specified values of any supported type (except strings) to the specified memory address.
+[Segment:Offset] = "String"   Writes the specified string to the specified memory address.
 Register                      Displays the specified register's value.
-Register = Value              Set the specified register to the specified value.
+Register = Value              Set the specified register to the specified byte/word.
 C                             Clears the output window.
 E                             Causes the emulated CPU to start executing code.
 EXE [Path]                    Loads an MS-DOS executable. (Limited support!)
@@ -26,16 +24,12 @@ TE                            Executes and displays instructions.
 TS                            Stops executing and displaying instructions.
 
 Notes:
--If no path is specified for a command a file dialog is displayed.
--Values for registers and memory locations can be:
- -Characters enclosed in single quotes. (One for 8 bits or two for 16 bits.)
- -Hexadecimal numbers.
- -Memory locations enclosed in square brackets.
- -Registers prefixed with an asterisk.
--Offsets, segments and counts can be:
- -Hexadecimal numbers.
- -Memory locations enclosed in square brackets.
- -Registers prefixed with an asterisk.
+-If no path is specified for a command a dialog is displayed.
+-Values for registers, memory locations, segments, offsets and counts can be:
+ -Hexadecimal numeric literals.
+ -Memory locations enclosed in square brackets. 
+ -Registers.
+ -Single characters.
+ -Strings - for memory locations only.
 -The commandline can be used to specify a script that is executed at start up.
--All script files must have the following text as their fist line (no preceding blank lines allowed): "[SCRIPT]".
-[/raw]
+-All script files must have the following text as their first line (no preceding blank lines allowed): "[SCRIPT]".
