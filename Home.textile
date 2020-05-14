@@ -1,4 +1,5 @@
-[Help]
+8086 Emulator
+
 ?                             Displays this summary.
 $ Path                        Executes the commands in the specified file.
 [Segment:Offset]              Displays the specified memory location contents as a byte, word, and first two bytes as characters.
