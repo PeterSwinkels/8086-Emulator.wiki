@@ -2,4 +2,4 @@
 
 2. The same help can be viewed using the "?" question mark command in the emulator.
 
-3. Hoover over the windows, input fields and buttons to see tooltips.
+3. Hoover over the windows, input fields and buttons for tooltips.
