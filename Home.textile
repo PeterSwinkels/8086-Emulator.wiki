@@ -1,1 +1,5 @@
-See the file Help.txt in this repositories documents folder.
+1. See the file Help.txt in this repositories documents folder.
+
+2. The same help can be viewed using the "?" question mark command in the emulator.
+
+3. Hoover over the windows, input fields and buttons to see tooltips.
